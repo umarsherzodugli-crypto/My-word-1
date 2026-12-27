@@ -1,0 +1,6 @@
+{
+  "name": "3D Карта с холмами и магазином",
+  "description": "Интерактивная 3D карта местности размером 600×600 пикселей с процедурными холмами, тропинкой, деревьями и детализированным магазином в центре.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
